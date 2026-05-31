@@ -1,0 +1,13 @@
+INFO:     Started server process [78729]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65014 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65016 - "GET /api/accounts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65085 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65085 - "GET /assets/index-wa57kc_7.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:65087 - "GET /assets/index-BVkaOE7Q.js HTTP/1.1" 304 Not Modified
+INFO:     ('127.0.0.1', 65089) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:65085 - "GET /%40vite/client HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65087 - "GET /api/accounts HTTP/1.1" 200 OK
